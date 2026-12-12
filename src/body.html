@@ -122,6 +122,9 @@ section{padding-block:72px;border-top:1px solid var(--line)}
 .land .game{background:#F5E3C0}
 .land-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:520px}
 .land-row .game{border-width:4px;border-radius:20px}
+.land.gb .game{background:#0b1626}
+.gb-shots{margin-top:22px}
+.gb-shots .phone{max-width:150px}
 .visual{display:flex;flex-direction:column;justify-content:center;min-width:0}
 @media (max-width:860px){
   .project{grid-template-columns:minmax(0,1fr);gap:28px}
@@ -225,12 +228,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         </div>
         <div class="status">
           <span class="pill beta">iOS · beta abierta en TestFlight</span>
-          <span class="pill beta">Android · beta abierta</span>
+          <span class="pill beta">Android y Wear OS · beta abierta</span>
           <span class="pill">7 idiomas</span>
         </div>
-        <p class="what">Convierte un móvil montado tras el volante en un cuadro de mandos en vivo: velocidad, potencia, batería, neumáticos, puertas y carga. Habla con el coche por Bluetooth, sin servidor ni cuenta en la nube.</p>
+        <p class="what">Convierte un móvil montado tras el volante en un cuadro de mandos en vivo: velocidad, potencia, consumo, batería, autonomía, neumáticos y carga. Habla con el coche por Bluetooth, sin servidor ni cuenta en la nube. Añade navegación giro a giro con voz, avisos de límites y radares, y un planificador de viajes con paradas de carga.</p>
         <dl>
-          <div><dt>Qué hice</dt><dd>Apps nativas en iOS y Android con modo vertical, horizontal y HUD, controles del coche, widgets, Live Activity, app de Apple Watch, suscripción y pago único, y anuncios con consentimiento RGPD.</dd></div>
+          <div><dt>Qué hice</dt><dd>Apps nativas en iOS y Android con modo vertical, HUD y un cuadro de relojes a pantalla completa en horizontal (tres estilos y seis colores), navegación propia, historial de viajes y de neumáticos, controles del coche, widgets, Live Activity, apps para Apple Watch y Wear OS, suscripción y pago único, y anuncios con consentimiento RGPD.</dd></div>
           <div><dt>Reto técnico</dt><dd>
             <ul>
               <li>En Android implementé en Kotlin el protocolo Bluetooth cifrado del coche: sesión, firma de mensajes, tramas y Protobuf.</li>
@@ -238,7 +241,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
               <li>Por seguridad, los controles solo funcionan con el coche aparcado y piden confirmación.</li>
             </ul>
           </dd></div>
-          <div><dt>Tecnologías</dt><dd class="stack"><span>Swift</span><span>SwiftUI</span><span>Core Bluetooth</span><span>ActivityKit</span><span>Kotlin</span><span>Compose</span><span>Protobuf</span><span>CryptoKit</span><span>AdMob</span></dd></div>
+          <div><dt>Tecnologías</dt><dd class="stack"><span>Swift</span><span>SwiftUI</span><span>Core Bluetooth</span><span>ActivityKit</span><span>Kotlin</span><span>Compose</span><span>Protobuf</span><span>CryptoKit</span><span>Wear OS</span><span>AdMob</span></dd></div>
         </dl>
         <div class="btns">
           <a class="btn primary" href="https://testflight.apple.com/join/BWk671ut">Beta iPhone (TestFlight)</a>
@@ -247,12 +250,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         </div>
       </div>
       <div class="visual">
-        <div class="shots">
+        <div class="land gb">
+          <div class="game"><img src="assets/glanceboard-cuadro-1.jpg" alt="Cuadro de relojes en horizontal, estilo degradado naranja: 52 km/h, 78 % de batería y 398 km de autonomía" loading="lazy"></div>
+          <div class="land-row">
+            <div class="game"><img src="assets/glanceboard-cuadro-2.jpg" alt="Cuadro de relojes en estilo liso, color azul hielo" loading="lazy"></div>
+            <div class="game"><img src="assets/glanceboard-cuadro-3.jpg" alt="Cuadro de relojes en estilo mínimo, color violeta" loading="lazy"></div>
+          </div>
+        </div>
+        <div class="shots gb-shots">
           <div class="phone"><img src="assets/glanceboard-1.jpg" alt="Pantalla de conducción con velocímetro en arco a 118 km/h" loading="lazy"></div>
           <div class="phone"><img src="assets/glanceboard-2.jpg" alt="Vista cenital del coche con presión de cada neumático" loading="lazy"></div>
           <div class="phone"><img src="assets/glanceboard-3.jpg" alt="Pantalla de carga con porcentaje y autonomía" loading="lazy"></div>
         </div>
-        <p class="figcap">Capturas de la versión Android, con datos de demostración.</p>
+        <p class="figcap">Cuadro de relojes en iPhone (arriba) y pantallas de la versión Android, con datos de demostración.</p>
       </div>
     </article>
 
